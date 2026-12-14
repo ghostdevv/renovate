@@ -4,7 +4,7 @@
 	"scripts": {
 		"check": "renovate-config-validator default.json renovate.json"
 	},
-	"packageManager": "pnpm@11.15.0",
+	"packageManager": "pnpm@12.29.0",
 	"devDependencies": {
 		"renovate": "45.28.5"
 	}
